@@ -2,10 +2,14 @@
 
 ## Implementation plan
 
-1. Screenshot the statellite imagery from 50000 lat long lacations in 2017, 2019, 2021
+1. Screenshot the satellite imagery from 50000 lat long locations in 2017, 2019, 2021
 2. Use a pretrained model to run segmentation/object detection on the satellite imagery
 3. Train a model to compare the segmentation of 2017, 2019, 2021 at the same location to output a single scalar as the probability of finding illegal factory expansion.
 
+## TODO:
+1. 已經做好的地號多邊形資料
+2. Pretrained pytorch segmentation model: https://github.com/qubvel/segmentation_models.pytorch#start
+3. Similarity model: train on the 新增+擴建資料
 
 ## 國土利用監測整合資訊網
 - https://landchg.tcd.gov.tw/Module/RWD/Web/Default.aspx
