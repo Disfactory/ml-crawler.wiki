@@ -71,3 +71,5 @@ https://docs.google.com/presentation/d/1hyak0PdXA3CpxSC82T7ahmp0AbqjEJS2c3AcnhUR
 
 - 地號辨識
 更新，另一個方法可以從 Ronny 的 API 拿到地段範圍，並繪製於目前座標的圖層上從 Easymap 拿到地段，從 https://twland.ronny.tw/ 拿到圖資繪製到地圖上，不過 1. 的 easymap 現在在後端是 async job，是否要開個 API、是否會增加後端負擔、速度表現，可能都需要再想
+
+https://g0v.hackmd.io/1wqed0vfQtW91i9CkM5emA
